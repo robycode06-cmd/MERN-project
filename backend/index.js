@@ -1,7 +1,7 @@
 import express from "express";
 import dotenv from "dotenv";
 import connectDB from "./db_connect.js";
-
+import auth_router from "./routes/auth_route.js";
 
 
 //config
@@ -16,6 +16,7 @@ const app = express();
 //middleware
 app.use(express.json());
 app.use(express.urlencoded({extended:false}));
+app.use('/',auth_router)
 
 
 

@@ -1,5 +1,5 @@
 import express from "express";
-import USER from '../model/User';
+import USER from '../model/User.js';
 import bcrypt from "bcrypt";
 
 async function createUser(req,res){
